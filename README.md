@@ -1,16 +1,16 @@
-# Hi, I'm a Computer Science & Engineering (AI & ML) Student 👋
+# Hi, I'm a Computer Science & Engineering (AI & ML) Student
 
 Welcome to my GitHub profile! I'm an enthusiastic **B.E. Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning** at **KGiSL College** (2025–2029).
 
 I enjoy learning new technologies, building practical projects, and improving my programming and problem-solving skills.
 
-## 🎓 Education
+## Education
 
 - **Degree:** B.E. Computer Science and Engineering (Artificial Intelligence & Machine Learning)
 - **Institution:** KGiSL College
 - **Batch:** 2025–2029
 
-## 💻 Technical Interests
+## Technical Interests
 
 - Programming with C, Java, and Python
 - Artificial Intelligence and Machine Learning
@@ -20,7 +20,7 @@ I enjoy learning new technologies, building practical projects, and improving my
 - Blockchain and Ethereum smart contracts
 - Linux, Git, and GitHub
 
-## 🛠️ Technologies I've Worked With
+## Technologies I've Worked With
 
 - **Languages:** C, Java, Python, R, SQL
 - **Data Science:** Pandas, NumPy, data preprocessing, data analysis, visualization
@@ -30,7 +30,7 @@ I enjoy learning new technologies, building practical projects, and improving my
 
 *This list reflects technologies I've studied or used in coursework and projects; I'm continuing to develop my skills.*
 
-## 🚀 Projects & Academic Work
+## Projects & Academic Work
 
 ### 1. NLP-Based Smart English Communication Assistant
 A project that takes microphone input, converts speech to text, and uses natural language processing to help improve grammar, spelling, and sentence structure.
@@ -47,7 +47,7 @@ Exploring blockchain concepts, Ethereum, wallets, and smart-contract development
 ### 5. Data Science Practical Exercises
 Working with datasets, missing values, outliers, correlation, regression, statistical analysis, and dashboards.
 
-## 📚 Currently Learning
+## Currently Learning
 
 - Machine learning concepts and model development
 - Python for data science
@@ -56,7 +56,7 @@ Working with datasets, missing values, outliers, correlation, regression, statis
 - Database connectivity and application development
 - Building and presenting practical projects
 
-## 🎯 Goals
+## Goals
 
 - Strengthen my programming fundamentals.
 - Build useful real-world projects.
@@ -64,17 +64,17 @@ Working with datasets, missing values, outliers, correlation, regression, statis
 - Improve problem-solving and teamwork.
 - Keep learning and grow as a software developer.
 
-## 🎮 Interests
+## Interests
 
 - Exploring technology and new software
 - Anime and gaming
 - Creative digital designs and wallpapers
 - Learning through hands-on projects
 
-## 🤝 Connect
+## Connect
 
 I'm interested in learning, collaborating on student projects, and sharing ideas with other developers.
 
 ---
 
-⭐ **Thanks for visiting my profile!** I'm learning step by step and working towards becoming a skilled technology professional.
+**Thanks for visiting my profile!** I'm learning step by step and working towards becoming a skilled technology professional.
